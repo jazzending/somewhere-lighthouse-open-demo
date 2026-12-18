@@ -1,12 +1,57 @@
-# Somewhere, a Lighthouse — open demo
+# Somewhere, a Lighthouse
 
-A small, bilingual web demo inspired by [Somewhere, a Lighthouse](https://somewhere-lighthouse.web.app/), a personal creative project about encountering a lighthouse and taking a quiet moment.
+> Write a thought—or leave the page blank. Meet a real lighthouse, and take a small postcard with you.
 
-This repository is a simplified, independently runnable example. It is **not** the source code of the live website.
+[Visit the live experience](https://somewhere-lighthouse.web.app/)
 
-## Try it
+This repository contains a small, independently runnable open demo inspired by the live project. It shows one version of the lighthouse encounter in plain HTML, CSS, and JavaScript. **It is not the source code of the live website.**
 
-Open `index.html` in a browser. If your browser blocks local scripts, start a local web server from this folder:
+## Why I made this
+
+I have always loved lighthouses. They stand quietly and steadily through changing weather, watching over passing ships and helping people who are lost find a way home.
+
+Some people become lighthouses in our lives. Their steady presence can help us find our own way without deciding the route for us. This project translates that metaphor into a small digital experience: a place to pause, express a thought, or simply arrive without having to explain anything.
+
+The lighthouse is not there to give instructions or promise that everything will be fixed. It is a quiet point of company and orientation—a reminder that light can remain visible, even when the way ahead is unclear.
+
+Building the live website was my first end-to-end project made from scratch. It is still evolving. This public demo is a small step toward making part of the idea easier to inspect, run, adapt, and discuss.
+
+## The experience
+
+On the live website, a visitor can write a short thought or skip writing entirely, then meet a randomly selected real lighthouse. The encounter connects the metaphor to an actual place: the site presents available location details and links to public sources for lighthouse information. Visitors can save or share a digital postcard from the encounter.
+
+The live project is currently in English. This open demo adds a small English and Simplified Chinese interface, with fictional lighthouse names and locations and original placeholder artwork.
+
+## Design principles
+
+- **An invitation, never a demand.** Writing is optional. The experience should still make sense if someone does not want to share a thought.
+- **Companionship, not advice.** The site offers a brief moment of reflection and quiet company; it does not tell visitors what their experience means or what they should do.
+- **Calm and deliberate design.** Visual details should help the experience feel natural, comfortable, and alive without adding noise or asking for attention for its own sake.
+- **A real-world anchor.** The live project is built around hundreds of real lighthouses. I gathered and cross-checked public geographic information so an encounter can point to an actual place, not only an abstract symbol.
+- **A small keepsake.** The postcard lets someone save or share the lighthouse they encountered, carrying a piece of the moment beyond the page.
+- **Clear boundaries.** The project supports reflection and self-expression. It is not mental-health treatment and is not a substitute for professional care.
+
+## What is in this repository
+
+The demo includes:
+
+- An optional short thought and a random lighthouse encounter.
+- English and Simplified Chinese interface text.
+- A simple lighthouse illustration drawn in SVG.
+- Local postcard generation in the browser.
+- No build step, framework, analytics, or external runtime dependency.
+
+The demo's lighthouse records are fictional. Text entered into the demo stays in the current browser session: this code makes no network calls and does not send the text to a server.
+
+The live website has its own source, research data, and production illustrations. They are not included here. The real-lighthouse research is based on publicly available geographic sources and is cross-checked. Its records and production artwork are kept separate from this demo; their source, reuse, and credit requirements need to be reviewed individually before any wider release.
+
+## Project status
+
+The live experience is online, and the project continues to evolve. Friends who have tried it told me they found it interesting. I have not yet verified wider visitor or usage numbers, so I do not make quantitative adoption claims. This repository is a newly published demo, not a mature open-source release of the complete website.
+
+## Run it locally
+
+Open `index.html` in a browser. If your browser blocks local scripts, start a local server from this folder:
 
 ```sh
 python3 -m http.server 8000
@@ -14,25 +59,41 @@ python3 -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-## What it demonstrates
-
-- A short, optional reflection followed by a randomly chosen lighthouse.
-- English and Simplified Chinese interface text.
-- A locally generated postcard PNG.
-- A plain HTML, CSS, and JavaScript implementation with no build step or external dependencies.
-
-The lighthouse names, locations, and artwork in this demo are fictional. The page has no analytics or network calls. Text entered into the box is used only in the current browser session and is not sent to a server.
-
-## Project scope
-
-The live project is a personal, non-clinical creative experience. The public demo is a new, small open-source release intended to make one interaction easy to inspect, run, and adapt. It does not include the live site's full source, real lighthouse research data, original production illustrations, or other private materials. Those are outside the scope of this repository.
-
-The live experience is for reflection and creative expression. It is not mental-health care or a substitute for professional support.
-
 ## Contributing
 
-Small, thoughtful improvements are welcome. Please open an issue before a larger change so the scope can be discussed. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Thoughtful, focused improvements are welcome. Useful areas include keyboard and screen-reader review, mobile layout, translations, and postcard export. Please open an issue before a larger change so the scope can be discussed.
 
-## License
+Please keep example records clearly fictional unless a real data source and its reuse terms are documented. Do not add trackers, external requests, production illustrations, or private project data.
 
-The code in this repository is released under the MIT License. See [LICENSE](LICENSE). The project name and the separately hosted live site's materials are not licensed by this repository.
+## License and project materials
+
+The software code in this repository is released under the MIT License; see [LICENSE](LICENSE). That license does not cover the separately hosted live website's production source, real-lighthouse dataset, production illustrations, or project name and branding. Any third-party data or material added in the future must include its source and applicable license or attribution.
+
+---
+
+## 中文说明
+
+### 项目起点
+
+我一直喜欢灯塔。无论天气如何，它们都会安静、稳定地伫立着，守望来往的船只，也为迷路的人指引回家的方向。
+
+有些人会成为我们生命里的灯塔。他们稳定的陪伴能帮助我们找到自己的方向，却不替我们决定该走哪条路。这个项目把这个隐喻变成一个小小的数字体验：人们可以停一停、写下一句话，也可以什么都不解释，直接来这里待一会儿。
+
+灯塔不会替人指路，也不会承诺一切都会好起来。它只是安静地陪伴、提供一个方向感，提醒我们即使前路不清晰，光也仍然可以在那里。
+
+### 体验与设计原则
+
+- **邀请，而不是要求。** 写下想法完全自愿；不想写的人也能完整体验这个项目。
+- **陪伴，而不是给建议。** 项目提供片刻的反思和安静陪伴，不替访客解释感受，也不告诉他们应该怎么做。
+- **平静、克制、有意图。** 视觉和互动应该自然、舒服、有生命力，但不制造多余干扰，也不为了吸引注意力而堆叠效果。
+- **让隐喻连接真实世界。** 正式网站围绕数百座真实灯塔展开。我整理并核对公开地理信息，让每次相遇都能指向一个真实地点。
+- **留下一张小小的纪念。** 明信片可以保存或分享，让这次相遇不只停留在网页里。
+- **说明项目边界。** 这是一个用于反思和自我表达的创意项目，不提供心理治疗，也不能替代专业帮助。
+
+### 公开示例仓库的范围
+
+这个仓库包含一个新公开的独立示例：可选的短句、随机遇见灯塔、英中双语界面、SVG 占位插画和本地明信片生成。示例灯塔均为虚构数据；输入内容只留在当前浏览器会话里，示例代码没有网络请求，也不会把文字发送到服务器。
+
+正式网站的完整源码、真实灯塔资料和正式插画没有放在这个仓库中。真实灯塔资料来自公开地理信息并经过核对；在公开使用前，相关来源、再使用和署名要求需要逐项确认。
+
+正式网站目前为英文。这个开源示例加入了简体中文界面，方便阅读和改编。朋友试用正式网站后告诉我他们觉得很有趣；我还没有核实更广泛的访问量或使用数据，因此不写未经核实的数字。运行方法、贡献方式和许可范围请见上文。
