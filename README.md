@@ -1,10 +1,21 @@
 # Somewhere, a Lighthouse
 
-> Write a thought—or leave the page blank. Meet a real lighthouse, and take a small postcard with you.
+[**Try the open demo →**](https://jazzending.github.io/somewhere-lighthouse-open-demo/) · [完整中文说明](#中文说明) · [Visit the full experience](https://somewhere-lighthouse.web.app/)
 
-[Visit the full live experience](https://somewhere-lighthouse.web.app/) · [Try the public open demo](https://jazzending.github.io/somewhere-lighthouse-open-demo/)
+Leave a thought, or leave the field blank. Meet a fictional lighthouse and save a postcard. The demo runs in your browser in English and Simplified Chinese, with no account or setup.
 
-This repository contains a small, independently runnable open demo inspired by the live project. It shows one version of the lighthouse encounter in plain HTML, CSS, and JavaScript. **It is not the source code of the live website.**
+### Try it in three steps
+
+1. Open the [demo](https://jazzending.github.io/somewhere-lighthouse-open-demo/). Select **中文** if you prefer Simplified Chinese.
+2. Select **Find a lighthouse**. Writing something first is optional.
+3. Select **Save postcard** to download a PNG.
+
+| Experience | What you get |
+| --- | --- |
+| [Open demo](https://jazzending.github.io/somewhere-lighthouse-open-demo/) | A standalone MIT-licensed HTML/CSS/JavaScript demo. Fictional places and original placeholder art. |
+| [Full experience](https://somewhere-lighthouse.web.app/) | The separate English-language website with real lighthouses. Its source, dataset and production illustrations are not in this repository. |
+
+**Something unclear on your first visit?** [Report a problem or suggest an improvement](https://github.com/jazzending/somewhere-lighthouse-open-demo/issues/new). A note on switching languages, finding a lighthouse, or saving the postcard on your device is useful. Browser and device type help; please leave out anything you wrote in the demo or other personal information.
 
 ## Why I made this
 
@@ -72,6 +83,12 @@ The software code in this repository is released under the MIT License; see [LIC
 ---
 
 ## 中文说明
+
+[**打开开源示例 →**](https://jazzending.github.io/somewhere-lighthouse-open-demo/) · [完整体验（英文）](https://somewhere-lighthouse.web.app/)
+
+这个仓库是一份可独立运行的双语示例，不是正式网站源码。打开后点 **中文**，可以不填任何文字，直接点 **寻找一座灯塔**，再点 **保存明信片** 下载 PNG。示例用的是虚构灯塔和原创占位插画。
+
+如果切换语言、寻找灯塔或保存明信片时卡住了，欢迎[在 GitHub 留一条反馈](https://github.com/jazzending/somewhere-lighthouse-open-demo/issues/new)。告诉我你用的设备和浏览器就好，不需要分享你写下的话或任何私人资料。
 
 ### 项目起点
 
