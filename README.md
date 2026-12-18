@@ -10,7 +10,7 @@ This repository contains a small, independently runnable open demo inspired by t
 
 I have always loved lighthouses. They stand quietly and steadily through changing weather, watching over passing ships and helping people who are lost find a way home.
 
-Some people become lighthouses in our lives. Their steady presence can help us find our own way without deciding the route for us. This project translates that metaphor into a small digital experience: a place to pause, express a thought, or simply arrive without having to explain anything.
+During difficult periods in my life, people reached out, listened, and stayed with me. Their support helped me explore the life I wanted. They became lighthouses for me. This project grew from gratitude for that care and the hope that tired or uncertain people might find a small light of their own.
 
 The lighthouse is not there to give instructions or promise that everything will be fixed. It is a quiet point of company and orientation—a reminder that light can remain visible, even when the way ahead is unclear.
 
@@ -77,7 +77,7 @@ The software code in this repository is released under the MIT License; see [LIC
 
 我一直喜欢灯塔。无论天气如何，它们都会安静、稳定地伫立着，守望来往的船只，也为迷路的人指引回家的方向。
 
-有些人会成为我们生命里的灯塔。他们稳定的陪伴能帮助我们找到自己的方向，却不替我们决定该走哪条路。这个项目把这个隐喻变成一个小小的数字体验：人们可以停一停、写下一句话，也可以什么都不解释，直接来这里待一会儿。
+在人生艰难的时期，有人主动联系我、倾听我，并陪在我身边。他们的支持帮助我继续探索自己想要的生活。他们成了我生命里的灯塔。这个项目源于我对这份支持的感激，也源于一个愿望：希望疲惫或迷茫的人也能找到属于自己的一点光。
 
 灯塔不会替人指路，也不会承诺一切都会好起来。它只是安静地陪伴、提供一个方向感，提醒我们即使前路不清晰，光也仍然可以在那里。
 
