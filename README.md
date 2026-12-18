@@ -2,7 +2,7 @@
 
 > Write a thought—or leave the page blank. Meet a real lighthouse, and take a small postcard with you.
 
-[Visit the live experience](https://somewhere-lighthouse.web.app/)
+[Visit the full live experience](https://somewhere-lighthouse.web.app/) · [Try the public open demo](https://jazzending.github.io/somewhere-lighthouse-open-demo/)
 
 This repository contains a small, independently runnable open demo inspired by the live project. It shows one version of the lighthouse encounter in plain HTML, CSS, and JavaScript. **It is not the source code of the live website.**
 
@@ -47,7 +47,7 @@ The live website has its own source, research data, and production illustrations
 
 ## Project status
 
-The live experience is online, and the project continues to evolve. Friends who have tried it told me they found it interesting. I have not yet verified wider visitor or usage numbers, so I do not make quantitative adoption claims. This repository is a newly published demo, not a mature open-source release of the complete website.
+The live experience is online, and the project continues to evolve. The standalone open demo is also hosted on GitHub Pages for a one-click preview. Friends who have tried the live experience told me they found it interesting. I have not yet verified wider visitor or usage numbers, so I do not make quantitative adoption claims. This repository is a newly published demo, not a mature open-source release of the complete website.
 
 ## Run it locally
 
