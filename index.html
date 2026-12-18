@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e8f0ed" />
+    <meta name="description" content="A small, bilingual lighthouse encounter and postcard demo." />
+    <title>Somewhere, a lighthouse — open demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow">A small open-source example</p>
+      <h1>Somewhere, a lighthouse</h1>
+      <p id="intro" class="intro">Leave a thought, or simply take a breath. Discover a lighthouse and save a postcard.</p>
+      <p id="note" class="note">This demo uses fictional lighthouses and original placeholder artwork. Your thought stays in this browser.</p>
+
+      <label id="thought-label" for="thought">Your thought (optional)</label>
+      <textarea id="thought" maxlength="120" rows="3" placeholder="A few words, or none at all"></textarea>
+
+      <div class="buttons">
+        <button id="discover" type="button">Find a lighthouse</button>
+        <button id="language" class="secondary" type="button" aria-label="Switch language">中文</button>
+      </div>
+
+      <section id="result" aria-live="polite" hidden>
+        <div class="art" aria-hidden="true">
+          <span class="star">✦</span>
+          <svg id="lighthouse-art" viewBox="0 0 160 180" role="img" aria-label="A small illustrated lighthouse">
+            <path d="M0 162 Q40 142 80 159 T160 157 V180 H0" fill="#799d9f" />
+            <path d="M60 150 L69 64 H91 L100 150Z" fill="#f7edda" stroke="#466769" stroke-width="3" />
+            <path d="M63 118 H97 M66 91 H94" stroke="#cd8c79" stroke-width="10" />
+            <path d="M66 64 V48 H94 V64 M63 48 L80 30 L97 48Z" fill="#f9ebce" stroke="#466769" stroke-width="3" />
+            <path d="M80 31 V22" stroke="#466769" stroke-width="3" />
+            <path d="M48 154H112" stroke="#466769" stroke-width="3" stroke-linecap="round" />
+          </svg>
+        </div>
+        <p id="location" class="eyebrow"></p>
+        <h2 id="name"></h2>
+        <p id="message" class="message"></p>
+        <button id="save" type="button">Save postcard</button>
+      </section>
+
+      <footer>
+        <span>Inspired by</span>
+        <a href="https://somewhere-lighthouse.web.app/" target="_blank" rel="noreferrer">Somewhere, a Lighthouse</a>.
+        <span>This is a simplified demo, not the live site's source code.</span>
+      </footer>
+    </main>
+    <script src="lighthouse-names.js"></script>
+    <script src="demo.js"></script>
+  </body>
+</html>
